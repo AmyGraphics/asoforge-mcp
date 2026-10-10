@@ -8,12 +8,12 @@
 
 | Tool | What it does |
 |------|-------------|
-| `autonomous_aso_architect` | Full ASO strategy from your app context: stage diagnosis (pre-launch → established), Apple vs Google Play ranking physics, honest ASO economics, 90-day roadmap, ethical doctrine that protects your dev account |
-| `optimize_keywords_metadata` | Keyword research triangulation (volume × difficulty × relevance), title/subtitle formulas, Apple keyword field discipline, Play description density, localization waves — calibrated for games, utilities, or subscription apps |
-| `convert_store_visitors` | Screenshot narrative arcs, app preview videos, honest ratings & reviews engine (value-moment prompts, never fake), Apple PPO & Play listing experiments — calibrated by your traffic mix |
-| `grow_app_downloads` | Launch & featuring strategy, organic growth loops (referral, content-output, collaboration, SEO), paid UA economics with written stop rules, web-to-app funnels — calibrated by budget |
-| `retain_monetize_users` | Onboarding & activation (time-to-first-value under 2 min), retention lifecycle & notification doctrine, subscription/IAP design, churn winback — calibrated by business model |
-| `analyze_live_app` | 🔴 **LIVE** — real-time App Store data via the official iTunes Search API: app profile (ratings, price, version, freshness), top-10 competitive landscape with gap analysis, metadata audit of the live listing, computed ASO opportunities. Data an LLM cannot know from memory. |
+| `aso.architect` | Full ASO strategy from your app context: stage diagnosis (pre-launch → established), Apple vs Google Play ranking physics, honest ASO economics, 90-day roadmap, ethical doctrine that protects your dev account |
+| `aso.optimize_keywords` | Keyword research triangulation (volume × difficulty × relevance), title/subtitle formulas, Apple keyword field discipline, Play description density, localization waves — calibrated for games, utilities, or subscription apps |
+| `aso.convert_visitors` | Screenshot narrative arcs, app preview videos, honest ratings & reviews engine (value-moment prompts, never fake), Apple PPO & Play listing experiments — calibrated by your traffic mix |
+| `aso.grow_downloads` | Launch & featuring strategy, organic growth loops (referral, content-output, collaboration, SEO), paid UA economics with written stop rules, web-to-app funnels — calibrated by budget |
+| `aso.retain_users` | Onboarding & activation (time-to-first-value under 2 min), retention lifecycle & notification doctrine, subscription/IAP design, churn winback — calibrated by business model |
+| `aso.analyze_app_live` | 🔴 **LIVE** — real-time App Store data via the official iTunes Search API: app profile (ratings, price, version, freshness), top-10 competitive landscape with gap analysis, metadata audit of the live listing, computed ASO opportunities. Data an LLM cannot know from memory. |
 
 ## ⚡ Quick Start
 
